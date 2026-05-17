@@ -1,0 +1,12 @@
+# Core
+requests>=2.31.0
+python-dotenv>=1.0.0
+web3>=6.15.0
+python-telegram-bot>=21.0
+apscheduler>=3.10.0
+
+# Database
+# SQLite is built-in, no extra dependency
+
+# Optional
+# aiohttp>=3.9.0  # For async HTTP
